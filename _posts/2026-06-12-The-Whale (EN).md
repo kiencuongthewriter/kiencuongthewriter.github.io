@@ -1,6 +1,6 @@
 ---
 layout: post
-title: The Whale
+title: The Whale (EN)
 feature-img: "assets/img/TheWhale-2026/The-Whale-Thumbnail.png"
 thumbnail: "assets/img/TheWhale-2026/The-Whale-Thumbnail.png"
 
@@ -10,6 +10,7 @@ artist: bohung-ham
 tags: [Short, Sci-fi]
 categories: [Anthology]
 ---
+![Page 0](https://i.ibb.co/7djKMKX0/The-Whale-000.webp)
 
 ![Page 1]({{ "/assets/img/TheWhale-2026/page_1.png" | relative_url}})
 
